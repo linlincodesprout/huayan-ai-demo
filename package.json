@@ -1,0 +1,15 @@
+{
+  "name": "huayan-conversation-rehearsal",
+  "version": "1.0.0",
+  "private": true,
+  "description": "话前：一个帮助用户在发送消息前预演误解与表达策略的 AI 工具",
+  "type": "module",
+  "scripts": {
+    "start": "node server.mjs",
+    "dev": "node --watch server.mjs",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
